@@ -1,7 +1,5 @@
 [
- {"id":"q1","category":"ウォームアップ","question":"赤いものといえば？","hint":"思いつくものをテンポよく！"},
- {"id":"q2","category":"たべもの","question":"おにぎりの具といえば？","hint":"定番から変わり種まで"},
- {"id":"q3","category":"いきもの","question":"水の中にすむ生き物といえば？","hint":"海でも川でもOK"},
- {"id":"q4","category":"くらし","question":"旅行に持っていくものといえば？","hint":"忘れ物には気をつけて"},
- {"id":"q5","category":"エンタメ","question":"スポーツの名前をあげて！","hint":"個人競技もチーム競技も"}
+ {"id":"css-hometown","label":"出身地","category":"CSS","question":"CSS出身地をたくさん答えろ！","hint":"思いつく限りどんどん答えよう！"},
+ {"id":"css-abroad","label":"留学先","category":"CSS","question":"CSS留学先（国）をたくさん答えろ！","hint":"思いつく限りどんどん答えよう！"},
+ {"id":"css-fullname","label":"フルネーム","category":"CSS","question":"CSSフルネームをたくさん答えろ！","hint":"思いつく限りどんどん答えよう！"}
 ]

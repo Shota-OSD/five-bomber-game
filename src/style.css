@@ -53,3 +53,5 @@
 .bomb-pulse.pulse-critical{animation:bomb-heartbeat .38s ease-in-out infinite;filter:drop-shadow(0 0 10px #ff693b)}
 @keyframes bomb-heartbeat{0%,100%{transform:scale(var(--bomb-scale))}20%{transform:scale(calc(var(--bomb-scale) * 1.08))}35%{transform:scale(var(--bomb-scale))}50%{transform:scale(calc(var(--bomb-scale) * 1.05))}70%{transform:scale(var(--bomb-scale))}}
 @media(prefers-reduced-motion:reduce){.bomb-pulse.pulse-playing,.bomb-pulse.pulse-urgent,.bomb-pulse.pulse-critical{animation:none;transition:none}}
+.set-select{margin-left:14px;border:1px solid #b6c8cf;border-radius:5px;background:#fff;padding:5px 8px;font-size:11px;font-weight:700;color:#334757}.set-select:disabled{opacity:.5;cursor:default}
+.picker-list{display:grid;gap:10px;margin-top:18px}.picker-item{display:flex;flex-direction:column;gap:4px;text-align:left;border:2px solid #dce6e1;border-radius:8px;background:#fff;padding:14px 16px;color:#203649}.picker-item b{font-size:15px}.picker-item span{font-size:11px;color:#91a09e}.picker-item:hover{background:#fff9e9}.picker-item.selected{border-color:#f3b849;background:#fff3dc}
